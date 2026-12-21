@@ -1,3 +1,5 @@
+-- -*- mode: sql; sql-product: postgres; -*-
+-- vim: set ft=pgsql :
 INSERT INTO sales.orders (externalid,customerid,custname,dt,itemid,price,qtty) VALUES
 	 (336,6,'--','2025-01-04',81989,188,3),
 	 (336,6,'--','2025-01-04',174944,658,1),
